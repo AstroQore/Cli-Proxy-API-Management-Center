@@ -21,8 +21,11 @@ import iconGemini from '@/assets/icons/gemini.svg';
 import iconClaude from '@/assets/icons/claude.svg';
 import iconDoubao from '@/assets/icons/doubao.svg';
 import iconErnie from '@/assets/icons/ernie.svg';
+import iconMimo from '@/assets/icons/mimo.svg';
+import iconMoonshot from '@/assets/icons/moonshot.svg';
 import iconOpenaiLight from '@/assets/icons/openai-light.svg';
 import iconOpenaiDark from '@/assets/icons/openai-dark.svg';
+import iconQianfan from '@/assets/icons/qianfan.svg';
 import iconQwen from '@/assets/icons/qwen.svg';
 import iconHunyuan from '@/assets/icons/hunyuan.svg';
 import iconKimiLight from '@/assets/icons/kimi-light.svg';
@@ -39,9 +42,12 @@ const MODEL_CATEGORY_ICONS: Record<string, string | { light: string; dark: strin
   claude: iconClaude,
   gemini: iconGemini,
   doubao: iconDoubao,
+  mimo: iconMimo,
+  moonshot: iconMoonshot,
   qwen: iconQwen,
   kimi: { light: iconKimiLight, dark: iconKimiDark },
   ernie: iconErnie,
+  qianfan: iconQianfan,
   glm: iconGlm,
   hunyuan: iconHunyuan,
   grok: iconGrok,

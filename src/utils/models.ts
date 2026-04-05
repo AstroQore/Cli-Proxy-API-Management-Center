@@ -15,10 +15,9 @@ const MODEL_CATEGORIES = [
   { id: 'gemini', label: 'Gemini', patterns: [/gemini/i, /\bgai\b/i] },
   {
     id: 'doubao',
-    label: 'Doubao / Volcano',
+    label: 'Doubao',
     patterns: [
       /\bdoubao\b/i,
-      /\bmimo\b/i,
       /\bmusesteamer\b/i,
       /\bseedance\b/i,
       /\bseedream\b/i,
@@ -27,13 +26,22 @@ const MODEL_CATEGORIES = [
       /\bseaweed\b/i,
     ],
   },
-  { id: 'kimi', label: 'Moonshot / Kimi', patterns: [/kimi/i, /moonshot/i] },
+  { id: 'mimo', label: 'MiMo', patterns: [/\bmimo\b/i] },
+  { id: 'kimi', label: 'Kimi', patterns: [/kimi/i] },
+  { id: 'moonshot', label: 'Moonshot', patterns: [/moonshot/i] },
   { id: 'qwen', label: 'Qwen', patterns: [/qwen/i, /\bqwq\b/i, /\bqvq\b/i, /\btongyi\b/i] },
   {
     id: 'ernie',
-    label: 'ERNIE / Qianfan',
+    label: 'ERNIE',
     patterns: [
       /\bernie\b/i,
+      /\bwenxin\b/i,
+    ],
+  },
+  {
+    id: 'qianfan',
+    label: 'Qianfan',
+    patterns: [
       /\bqianfan\b/i,
       /\bqfintentrecog/i,
       /\bpaddleocr\b/i,
