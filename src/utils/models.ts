@@ -13,12 +13,39 @@ const MODEL_CATEGORIES = [
   { id: 'gpt', label: 'GPT', patterns: [/gpt/i, /\bo\d\b/i, /\bo\d+\.?/i, /\bchatgpt/i] },
   { id: 'claude', label: 'Claude', patterns: [/claude/i] },
   { id: 'gemini', label: 'Gemini', patterns: [/gemini/i, /\bgai\b/i] },
-  { id: 'kimi', label: 'Kimi', patterns: [/kimi/i] },
-  { id: 'qwen', label: 'Qwen', patterns: [/qwen/i] },
+  {
+    id: 'doubao',
+    label: 'Doubao / Volcano',
+    patterns: [
+      /\bdoubao\b/i,
+      /\bmimo\b/i,
+      /\bmusesteamer\b/i,
+      /\bseedance\b/i,
+      /\bseedream\b/i,
+      /\bseededit\b/i,
+      /\bseed3d\b/i,
+      /\bseaweed\b/i,
+    ],
+  },
+  { id: 'kimi', label: 'Moonshot / Kimi', patterns: [/kimi/i, /moonshot/i] },
+  { id: 'qwen', label: 'Qwen', patterns: [/qwen/i, /\bqwq\b/i, /\bqvq\b/i, /\btongyi\b/i] },
+  {
+    id: 'ernie',
+    label: 'ERNIE / Qianfan',
+    patterns: [
+      /\bernie\b/i,
+      /\bqianfan\b/i,
+      /\bqfintentrecog/i,
+      /\bpaddleocr\b/i,
+      /\bpp-structure/i,
+    ],
+  },
   { id: 'glm', label: 'GLM', patterns: [/glm/i, /chatglm/i] },
+  { id: 'hunyuan', label: 'Hunyuan', patterns: [/\bhunyuan\b/i] },
   { id: 'grok', label: 'Grok', patterns: [/grok/i] },
   { id: 'deepseek', label: 'DeepSeek', patterns: [/deepseek/i] },
-  { id: 'minimax', label: 'MiniMax', patterns: [/minimax/i, /abab/i] }
+  { id: 'minimax', label: 'MiniMax', patterns: [/minimax/i, /abab/i] },
+  { id: 'kling', label: 'Kling', patterns: [/\bkling\b/i] },
 ];
 
 const matchCategory = (text: string) => {
@@ -90,11 +117,14 @@ export interface ModelGroup {
   items: ModelInfo[];
 }
 
-export function classifyModels(models: ModelInfo[] = [], { otherLabel = 'Other' } = {}): ModelGroup[] {
+export function classifyModels(
+  models: ModelInfo[] = [],
+  { otherLabel = 'Other' } = {}
+): ModelGroup[] {
   const groups: ModelGroup[] = MODEL_CATEGORIES.map((category) => ({
     id: category.id,
     label: category.label,
-    items: []
+    items: [],
   }));
 
   const otherGroup: ModelGroup = { id: 'other', label: otherLabel, items: [] };
